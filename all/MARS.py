@@ -235,9 +235,7 @@ class MOFExpertSystem:
         'C4H8CL2S': ['C4H8CL2S', 'C4H8Cl2S', '二氯乙硫醚', 'MUSTARD GAS'],
         'C4H9CLS': ['C4H9CLS', 'C4H9ClS', '氯乙硫醚', 'CHLOROETHYL SULFIDE'],
         'C7H16FO2P': ['C7H16FO2P', 'C7H16FO2P',
-            '沙林', 'SARIN', 'GB', 
-            '甲基氟膦酸异丙酯',
-            'Isopropyl methylphosphonofluoridate'
+            '梭曼', 'SOMAN'
         ],
         'C8H10': ['C8H10', '二甲苯', 'XYLENE'],
         'n-C4H10': ['n-C4H10', 'nC4H10', '正丁烷', 'n-BUTANE'],
@@ -871,7 +869,7 @@ class MOFExpertSystem:
             'C3H9O3P': '(C3H9O3P|磷酸三甲酯|TRIMETHYL PHOSPHATE)',
             'C4H8CL2S': '(C4H8CL2S|二氯乙硫醚|MUSTARD GAS)',
             'C4H9CLS': '(C4H9CLS|氯乙硫醚|CHLOROETHYL SULFIDE)',
-            'C7H16FO2P': '(C7H16FO2P|沙林|SARIN)',
+            'C7H16FO2P': '(C7H16FO2P|梭曼|SOMAN)',
             'C8H10': '(C8H10|二甲苯|XYLENE)',
             'n-C4H10': '(n-C4H10|正丁烷|N-BUTANE)',
             'n-C5H12': '(n-C5H12|正戊烷|N-PENTANE)',
